@@ -1,0 +1,68 @@
+    /* ---------- Full–screen backdrop ---------- */
+    body, html {
+      height: 100%;
+    }
+    /* Soft white overlay for the frosted‑glass effect */
+    .bg-city::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(4px);
+    }
+
+    /* ---------- Card ---------- */
+    .login-card {
+      position: relative;          /* escape the backdrop‑blur */
+      z-index: 1;
+      width: 100%;
+      max-width: 380px;
+      border: none;
+      /* vertical gradient: top = black, bottom = yellow */
+      background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+      color: #fff;
+      box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.3);
+    }
+
+    /* tweak Bootstrap form‑controls for dark background */
+    .login-card .form-control {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid rgba(255,255,255,0.5);
+      border-radius: 0;
+      color: #fff;
+    }
+    .login-card .form-control:focus {
+      background: transparent;
+      color: #fff;
+      box-shadow: none;
+      border-color: #ffd700;
+    }
+
+    /* ---------- Buttons & links ---------- */
+    .btn-login {
+      background: rgba(30, 30, 30, 0.712);
+      border: none;
+      color: #fff;
+      width: 100%;
+      transition: background 0.25s, color 0.25s;
+    }
+    .btn-login:hover,
+    .btn-login:focus {
+      background: #ffd700;
+      color: #000;
+    }
+    .btn-login:active {
+      transform: scale(0.97);
+    }
+
+    .forgot-link {
+      color: #1e1d1d;
+      transition: color 0.25s;
+      text-decoration: none;
+    }
+    .forgot-link:hover,
+    .forgot-link:focus {
+      color: #ffe944;
+      text-decoration: underline;
+    }

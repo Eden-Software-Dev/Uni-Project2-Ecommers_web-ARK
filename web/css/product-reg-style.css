@@ -1,0 +1,50 @@
+body {
+  background: linear-gradient(to right, #000000, #2b2b2a);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+h2 {
+  color: #343a40;
+}
+.img-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+.btn-primary {
+  background-color: #ff7f50;
+  border-color: #ff7f50;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #ff4500;
+  border-color: #ff4500;
+}
+
+/* Tag (chip) style */
+.tag {
+  background-color: #ffd700;
+  color: #000;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tag .remove-btn {
+  background: none;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}

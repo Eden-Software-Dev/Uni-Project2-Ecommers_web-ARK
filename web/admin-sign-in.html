@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ARK | Admin Login</title>
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/admin-signin-style.css">
+        <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    </head>
+    <body>
+        <div class="container-fluid login-container">
+            <div class="row no-gutters min-vh-100">
+                <!-- Left Panel -->
+                <div class="col-md-6 d-flex align-items-center justify-content-center left-panel">
+                    <div class="text-center">
+                        <img src="img/core-img/logo2-bg.png" class="logo mb-3">
+                        <h2 class="text-white">ARK | Admin</h2>
+                    </div>
+                </div>
+
+                <!-- Right Panel -->
+                <div class="col-md-6 d-flex align-items-center justify-content-center">
+                    <div class="login-box p-4">
+                        <h3 class="mb-3 text-center">Welcome </h3>
+                        <p class="mb-4">Please login to Admin Dashboard.</p>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Username" id="username" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" class="form-control" placeholder="Password" id="password" required>
+                        </div>
+                        <button class="btn btn-orange btn-block" onclick="signIn();">Login</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <script src="js/adminSignIn.js"></script>
+    </body>
+</html>

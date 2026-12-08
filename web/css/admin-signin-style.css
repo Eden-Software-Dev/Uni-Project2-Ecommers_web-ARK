@@ -1,0 +1,63 @@
+/* General Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Custom container styles */
+.login-container {
+    background-color: #000000; /* Deep teal background */
+}
+
+/* Left Panel */
+.left-panel {
+  background-color: #000000;
+  flex-direction: column;
+}
+
+.logo {
+  width: 300px;
+  height: auto;
+}
+
+/* Login Box */
+.login-box {
+  max-width: 400px;
+  background: transparent;
+  color: white;
+}
+
+/* Welcome Text */
+.login-box h3 {
+  color: white;
+}
+
+/* Button Styling */
+.btn-orange {
+    background-color: #e6cf00;
+  border: none;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-orange:hover {
+  background-color: #e65100;
+}
+
+/* Input Fields */
+.form-control {
+  background-color: #fff;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Forgot Password */
+.forgot-link {
+  color: #bbb;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  color: white;
+}
